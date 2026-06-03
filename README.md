@@ -105,6 +105,40 @@ https://github.com/micahhenryscloud/cloud-project-4-linux-ansible-automation
 
 ---
 
+### 5. Cloud Networking Foundations
+
+**Repository**
+
+https://github.com/micahhenryscloud/cloud-networking-foundations
+
+**Technologies / Concepts**
+
+- IP Addressing
+- CIDR
+- Subnetting
+- TCP / UDP
+- Ports
+- DNS
+- HTTP / HTTPS
+- Firewalls
+- Security Groups
+- Network ACLs
+- Routing
+- NAT
+- Load Balancing
+- Linux Networking Commands
+
+**Key Skills Demonstrated**
+
+- Cloud networking fundamentals
+- AWS networking concepts
+- Network troubleshooting
+- DNS and HTTP testing
+- Security group and firewall reasoning
+- Routing and NAT understanding
+
+---
+
 ## Core Technologies Covered
 
 - AWS
@@ -120,6 +154,16 @@ https://github.com/micahhenryscloud/cloud-project-4-linux-ansible-automation
 - Infrastructure as Code
 - Cloud Networking
 - Monitoring and Observability
+- IP Addressing
+- CIDR
+- TCP / UDP
+- DNS
+- HTTP / HTTPS
+- Security Groups
+- Network ACLs
+- Routing
+- NAT
+- Load Balancing
 
 ## About
 
